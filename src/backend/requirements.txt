@@ -282,7 +282,7 @@ referencing==0.36.2
     #   jsonschema-specifications
 regex==2024.11.6
     # via tiktoken
-requests==2.32.4
+requests==2.32.5
     # via
     #   azure-core
     #   msal
